@@ -1,0 +1,18 @@
+{
+    "data": {
+        "id": "c86c9b43-8b74-4cd5-a236-64b93916535e",
+        "key": "http:80",
+        "load_balancer_id": "VPSGB-LBR-Y2QPCMHC",
+        "protocol": "http",
+        "port": 80,
+        "algorithm": "least_connections",
+        "health_check": true,
+        "health_check_type": "http",
+        "health_check_interval_seconds": 5,
+        "health_check_timeout_seconds": 3,
+        "health_check_max_retries": 3,
+        "health_check_http_path": "/",
+        "state": "ready",
+        "health": "healthy"
+    }
+}

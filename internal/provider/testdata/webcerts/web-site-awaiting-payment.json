@@ -1,0 +1,64 @@
+{
+    "data": {
+        "id": "VPSGB-WEB-9A5PDMGB",
+        "name": null,
+        "domain": "alice-example.co.uk",
+        "aliases": [],
+        "plan": "linux",
+        "options": {},
+        "status": "awaiting_customer",
+        "status_reason": "payment",
+        "status_message": "Your invoice has been emailed. The website is set up as soon as it is paid.",
+        "required_action": {
+            "type": "payment",
+            "url": "https://www.vpsgb.co.uk/pay?product=web&ref=VPSGB-WEB-9A5PDMGB",
+            "instructions": "Pay the first month's invoice. The website is set up automatically once it is paid."
+        },
+        "state": null,
+        "php_version": "8.4",
+        "php_enabled": null,
+        "storage_gb": 10,
+        "storage_used_bytes": null,
+        "usage_checked_at": null,
+        "over_allowance_since": null,
+        "preview_url": null,
+        "sftp": {
+            "host": null,
+            "port": null,
+            "username": null
+        },
+        "database": {
+            "host": null,
+            "name": null,
+            "username": null
+        },
+        "price": {
+            "due_now": {
+                "amount": "1.99",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": {
+                "amount": "1.99",
+                "currency": "GBP",
+                "period": "month"
+            }
+        },
+        "payment": {
+            "required": true,
+            "status": "due",
+            "method": "invoice",
+            "pay_url": "https://www.vpsgb.co.uk/pay?product=web&ref=VPSGB-WEB-9A5PDMGB",
+            "invoice_id": "g3WEosNFdE"
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": 7,
+            "terms_url": null
+        },
+        "group": null,
+        "tags": {},
+        "created_at": "2026-10-16T10:49:03Z",
+        "activated_at": null
+    }
+}

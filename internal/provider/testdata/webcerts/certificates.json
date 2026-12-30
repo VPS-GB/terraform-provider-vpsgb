@@ -1,0 +1,233 @@
+{
+    "data": [
+        {
+            "id": "VPSGB-SSL-5KJDQZ9Z",
+            "name": null,
+            "product": "positivessl",
+            "common_name": "shop.example.com",
+            "additional_names": [],
+            "validation_method": "email",
+            "approver_email": "admin@example.com",
+            "server_type": "nginx",
+            "organization": null,
+            "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICmjCCAYICAQAwVTEZMBcGA1UEAwwQc2hvcC5leGFtcGxlLmNvbTELMAkGA1UE\nBhMCR0IxFjAUBgNVBAoMDUFsaWNlIEZha2VraXQxEzARBgNVBAgMClNvbWUtU3Rh\ndGUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC1j8cySKneb2ClnL1j\nykOf48KRgbQLigRKgEyMoLSa9DXKEtW1kV/OMDOiiJZ+nJEbzGsfjx4OY0tbv/Gb\ngStak4iBde2QS0HTw/8inAiQnjBkVpS9AwescyPzsnFdr/FNGr49xfc/1SCk81Bx\njxrz/Gcq2f80vP2i6XPqz5TpA7et44wG9aiAKGhkwcndh8I2DF/D++UxQU+gT/eh\naYH9LiqTdXF76XkwvWMuZ9ewgeuGcISvRpdwEoc8jJpyXRxmDSFKEvatQzH34oZj\nLKfRX5r1aCW0xh7GzKP3mKku3tcRJyBtcqN2qTmGpEVDD4skP5dQJAj0JPg+cZsf\nEzWXAgMBAAGgADANBgkqhkiG9w0BAQsFAAOCAQEAYtejPsdWt8nQGlQIuwB+YqW1\nq9Wh8Ao6x7YPKjYS69Im8UU57vPB3YKsBn8VxhfEfI5cKo94Q0AWGm3op2SiXEWv\nCSfl22IHke8RmE+yRcNtVD1O0CgZNcbXrThnnsXmZ1Dmp88UK6K8bLx62woRRkpr\nYQneciFfoYgtJkM5oR6gsAMeA4Esnb+gArm02Q8ZKa3/FqboSWKBS9S7ynl8xs/0\nzWMZbacZa87AP3ayG69GtIYQo2mbEKSt8pntrUCDZz+pj2VpZ/uwq6vOhz5QqRtC\nR9ddayWS51xQyH5Nu/UfiISUfkWema4/DTRwpv4zxYoYOW2ehI7TUzfivkSASg==\n-----END CERTIFICATE REQUEST-----\n",
+            "term_months": 12,
+            "status": "awaiting_customer",
+            "status_reason": "domain_validation",
+            "status_message": "The certificate authority needs to confirm you control this domain.",
+            "required_action": {
+                "type": "domain_validation",
+                "url": "https://www.vpsgb.co.uk/ssl-order?ref=VPSGB-SSL-5KJDQZ9Z",
+                "instructions": "Open the approval link the certificate authority emailed to admin@example.com. The certificate is issued within minutes of approval."
+            },
+            "validation": {
+                "http_file": null,
+                "dns": null,
+                "email": {
+                    "approver": "admin@example.com"
+                }
+            },
+            "certificate_pem": null,
+            "chain_pem": null,
+            "not_before": null,
+            "not_after": null,
+            "price": {
+                "due_now": {
+                    "amount": "19.99",
+                    "currency": "GBP",
+                    "period": null
+                },
+                "recurring": null
+            },
+            "payment": {
+                "required": false,
+                "status": "paid",
+                "method": "invoice",
+                "pay_url": null,
+                "invoice_id": "qrdDWTmz2Q"
+            },
+            "cancellation": {
+                "self_service": false,
+                "notice_days": null,
+                "terms_url": null
+            },
+            "group": null,
+            "tags": {},
+            "created_at": "2026-10-16T10:49:03Z"
+        },
+        {
+            "id": "VPSGB-SSL-BDA6QZ33",
+            "name": null,
+            "product": "instantssl-pro-ov",
+            "common_name": "ov.alice.example",
+            "additional_names": [],
+            "validation_method": "email",
+            "approver_email": "admin@alice.example",
+            "server_type": "apache",
+            "organization": {
+                "name": "Alice Fakekit Ltd",
+                "registration_number": "01234567",
+                "address": "1 Test Street",
+                "city": "London",
+                "region": "Greater London",
+                "postal_code": "SW1A 1AA",
+                "country": "GB",
+                "phone": "+44 20 7946 0000"
+            },
+            "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICpTCCAY0CAQAwYDEZMBcGA1UEAwwQb3YuYWxpY2UuZXhhbXBsZTELMAkGA1UE\nBhMCR0IxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoMGEludGVybmV0IFdp\nZGdpdHMgUHR5IEx0ZDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALFw\ns3aZ7U3s5kQF3Mzca7XiergbTyOEV/307HsRN0mz1q9IC/VxsgoG6lq89y4lDqqR\ncKx/EDnQRw4tmce8oUcOo2xsA8X6RTFOpd79DpUZxzA1mySkZuV55aCi984O9jtZ\nunycgyUzKuyXWhf0lKxlMYMONEgNoKR2B7Q4MG55dDUvtrqmIXt7RPilm4Uorxar\n/4y09z/Ep3m+Mjnpz65kzO630vPl5iRWbwTnkXK+w+l2VA/7pVfC2yTcr3s+HSsF\niRBaepfGJhEiExZgfz1TBz0mfYMqr1d/d9PNb3FjzoLXz9jtAI+UL7eC+bU/hFBD\nQW5l4yFUK19cuVYRgnkCAwEAAaAAMA0GCSqGSIb3DQEBCwUAA4IBAQCDNM2xFz3s\nuypYtN+GRjQmTCqQ6fckYdxAylDqx/zjThNdDRkyQmCvfcr5t3Rcj/hStCGef9u7\n4CnI6AIPcoeIvBFmu0iN3fdpYP9ToST9XA69m6kjtKwEpj/KXG+83eJLF0dso6d3\nvXRwRxkISOPyx9R4qpmkCc29z4UAZxHDQifqAgbd2H77ghxK9ixi3g/BqZPflIHm\nzyy2+nIbdGXzR4QRI/jauik3uT+OhVvkZMw8rsxWZ+C3pSjgFlGLF8gqkx5Tl1d/\n5OczVtvrkKBuNGdLBpVKnBd99uJfh/7AQf0dfuAiy7htUafxOUZ0t5j3dbL3nH0X\nve3ZutmWVlkk\n-----END CERTIFICATE REQUEST-----\n",
+            "term_months": 12,
+            "status": "awaiting_customer",
+            "status_reason": "payment",
+            "status_message": "Your invoice has been emailed. The certificate is ordered as soon as it is paid.",
+            "required_action": {
+                "type": "payment",
+                "url": "https://www.vpsgb.co.uk/pay?product=ssl&ref=VPSGB-SSL-BDA6QZ33",
+                "instructions": "Pay the invoice. The certificate is ordered from the certificate authority automatically once it is paid."
+            },
+            "validation": null,
+            "certificate_pem": null,
+            "chain_pem": null,
+            "not_before": null,
+            "not_after": null,
+            "price": {
+                "due_now": {
+                    "amount": "38.38",
+                    "currency": "GBP",
+                    "period": null
+                },
+                "recurring": null
+            },
+            "payment": {
+                "required": true,
+                "status": "due",
+                "method": "invoice",
+                "pay_url": "https://www.vpsgb.co.uk/pay?product=ssl&ref=VPSGB-SSL-BDA6QZ33",
+                "invoice_id": "s8PwEzPjVR"
+            },
+            "cancellation": {
+                "self_service": false,
+                "notice_days": null,
+                "terms_url": null
+            },
+            "group": null,
+            "tags": {},
+            "created_at": "2026-10-16T10:49:07Z"
+        },
+        {
+            "id": "VPSGB-SSL-TBTATTPV",
+            "name": null,
+            "product": "positivessl",
+            "common_name": "files.alice.example",
+            "additional_names": [],
+            "validation_method": "http_file",
+            "approver_email": null,
+            "server_type": "apache",
+            "organization": null,
+            "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICqDCCAZACAQAwYzEcMBoGA1UEAwwTZmlsZXMuYWxpY2UuZXhhbXBsZTELMAkG\nA1UEBhMCR0IxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoMGEludGVybmV0\nIFdpZGdpdHMgUHR5IEx0ZDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB\nALAOwu1KoeapyhB93SXwP73q1qF+5YAQEP/1HdJ4L9htB/Csn9oqKesz7TMp1wue\nVJQjSJYN0xTiI8j8M5tFDB3CJsV4f0DNe9sE8a1SLpkfCGuWIo/GtZApY34cT1q/\n52GCDNkVbCmmPgE2f7LTWRKPKDYYiZ+m4aBcIkayAm6tq9yY2OVfdFmPazXrAbxy\nE7mTwTxYJzdPIdJJeauIyrM0AZp/l0MPiXvtxY141L6pdTmrQLg3c4riBC/5sG+V\n8wgeJc011zxRYfxQ8f5/xHv0LoYI1PNVeVvdF0M4OzSkj3MMVDD2rSkvcD/gXPM6\nj/lD7xDzWy2XrMs8+kyPGckCAwEAAaAAMA0GCSqGSIb3DQEBCwUAA4IBAQALNZBh\nOiryWkZ4qqPpUtgEJEU4GsRKOzslswmjuboQlHxEWqi8hV4DpZB0ZEtXVQEjN/qU\nnPMAt3QnU0nHBZKhHsSgs5KGb+5kfnMMKcWYKMBetGemBxWzQ+zYz48nZ1zsgZV2\nUiO5cuWmmx+wZzf5/rwVFWPunkVIMEar8JmM25r/Vso6NI5TdO+x2dYXg6mSXJP8\nEQR/vGrj368sjvJOWrC8GFumu+uXCd7OndS82zgL80xFnbBra42lDVDqrMvvSJ3z\nbNFuLERjT74uZ+F32vYEbX0RxCs16jzC76FrIv5mGPnK+83XYgQGrrq8FaxoR2R8\ncbkiwvQoS/MnHzWq\n-----END CERTIFICATE REQUEST-----\n",
+            "term_months": 12,
+            "status": "awaiting_customer",
+            "status_reason": "domain_validation",
+            "status_message": "The certificate authority needs to confirm you control this domain.",
+            "required_action": {
+                "type": "domain_validation",
+                "url": "https://www.vpsgb.co.uk/ssl-order?ref=VPSGB-SSL-TBTATTPV",
+                "instructions": "Serve the file in validation.http_file at http://files.alice.example/.well-known/pki-validation/30735C11870B9FFDEBF4FD726F108309.txt over plain HTTP, with no redirect. It is checked every few minutes."
+            },
+            "validation": {
+                "http_file": {
+                    "path": "/.well-known/pki-validation/30735C11870B9FFDEBF4FD726F108309.txt",
+                    "name": "30735C11870B9FFDEBF4FD726F108309.txt",
+                    "content": "ade32353b20f4ea420291c47502c9b6c148d47f334b57fce15cb1a91f81c977e\ncomodoca.com\n47e4ad89ce1b608f"
+                },
+                "dns": null,
+                "email": null
+            },
+            "certificate_pem": null,
+            "chain_pem": null,
+            "not_before": null,
+            "not_after": null,
+            "price": {
+                "due_now": {
+                    "amount": "19.99",
+                    "currency": "GBP",
+                    "period": null
+                },
+                "recurring": null
+            },
+            "payment": {
+                "required": false,
+                "status": "paid",
+                "method": "invoice",
+                "pay_url": null,
+                "invoice_id": "7eesKnTm0s"
+            },
+            "cancellation": {
+                "self_service": false,
+                "notice_days": null,
+                "terms_url": null
+            },
+            "group": null,
+            "tags": {},
+            "created_at": "2026-10-16T10:49:07Z"
+        },
+        {
+            "id": "VPSGB-SSL-YGVCDMBG",
+            "name": null,
+            "product": "positivessl",
+            "common_name": "dns.alice.example",
+            "additional_names": [],
+            "validation_method": "dns_cname",
+            "approver_email": null,
+            "server_type": "apache",
+            "organization": null,
+            "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICpjCCAY4CAQAwYTEaMBgGA1UEAwwRZG5zLmFsaWNlLmV4YW1wbGUxCzAJBgNV\nBAYTAkdCMRMwEQYDVQQIDApTb21lLVN0YXRlMSEwHwYDVQQKDBhJbnRlcm5ldCBX\naWRnaXRzIFB0eSBMdGQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCH\nb0qoStq7gx/taxaA1LNT3F1EBNSCd7M0DnNaFc2CDjJHcDMn73PLavrRKZp320aJ\ngZXld20ERdseegwxPMcHNu7R4UYIB5qSnQNlVzVdAN8eHgGGA7WN9QRz/YHsev53\nNa0a0WhjhImvv0nLfYYMKqlyaFNaqfOZE8eCtKnQrDljsEz1DYTBPwYbLSjmt/9Q\nWsdJ9Zii1FL3tQzl11gorjXgYjGSOHzhWkg7rAu3693i001Cjz7QkmHoxxejeIyT\nA99saImNvaclFvT7TWJnf3ISr/u9AzfWZCCLM4b/nDtPRe49HALS71PF2knkm8wY\nukxrQ962fyqZ0O5bEUo9AgMBAAGgADANBgkqhkiG9w0BAQsFAAOCAQEAUKx627V1\nGl0UfQa3IzlRu1suOlkyEKHyJBcKzjrybhmke7mF+o/uDhJSclrbdEaKgZ19GoJu\nWnpBwxD8J+cemDyEt6qC7rf69cpdY7HUXQruAHTRgo4IgpbM1/pBRi23sLxbzxP/\nC5mvXBUH6pDZ6PjG5B4vLP4zGePF4LLVtX39XusRnJtgdQ1qCFLhPQC03SNr3qgf\nTnYJBS2KiBbhljrqeDHpjSFaudTwmFDZVkgTchIHjsZNNKx8NuGOsQ7O7sxai0+R\nqOksynSkWhmhKsVR/qEo0zST1yePTXiWty3vmTMPbmHPHrWHubnEItXxRAh70Wst\n6yHBNHALIPj83A==\n-----END CERTIFICATE REQUEST-----\n",
+            "term_months": 12,
+            "status": "active",
+            "status_reason": null,
+            "status_message": "Your certificate has been issued.",
+            "required_action": null,
+            "validation": {
+                "http_file": null,
+                "dns": {
+                    "name": "_f4180d8d5a49511f6e2561ae45e88de8.dns.alice.example",
+                    "type": "CNAME",
+                    "value": "0666bf406ba237d6a3bf4a29726374a5.2ffce8e5c06d765843681ba904fef08a.sectigo.com"
+                },
+                "email": null
+            },
+            "certificate_pem": "-----BEGIN CERTIFICATE-----\nMIIDjTCCAnWgAwIBAgIDRKojMA0GCSqGSIb3DQEBCwUAMFwxJjAkBgNVBAMMHUZh\na2VLaXQgVGVzdCBDQSAobm90IHRydXN0ZWQpMRAwDgYDVQQKDAdmYWtla2l0MQsw\nCQYDVQQGEwJBVTETMBEGA1UECAwKU29tZS1TdGF0ZTAeFw0yNjEwMTYxMDQ5MTJa\nFw0yNzExMTcxMDQ5MTJaMGExGjAYBgNVBAMMEWRucy5hbGljZS5leGFtcGxlMQsw\nCQYDVQQGEwJHQjETMBEGA1UECAwKU29tZS1TdGF0ZTEhMB8GA1UECgwYSW50ZXJu\nZXQgV2lkZ2l0cyBQdHkgTHRkMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC\nAQEAh29KqErau4Mf7WsWgNSzU9xdRATUgnezNA5zWhXNgg4yR3AzJ+9zy2r60Sma\nd9tGiYGV5XdtBEXbHnoMMTzHBzbu0eFGCAeakp0DZVc1XQDfHh4BhgO1jfUEc/2B\n7Hr+dzWtGtFoY4SJr79Jy32GDCqpcmhTWqnzmRPHgrSp0Kw5Y7BM9Q2EwT8GGy0o\n5rf/UFrHSfWYotRS97UM5ddYKK414GIxkjh84VpIO6wLt+vd4tNNQo8+0JJh6McX\no3iMkwPfbGiJjb2nJRb0+01iZ39yEq/7vQM31mQgizOG/5w7T0XuPRwC0u9TxdpJ\n5JvMGLpMa0Petn8qmdDuWxFKPQIDAQABo1MwUTAdBgNVHQ4EFgQUhHIYvSi74wHc\nFi/vyfoE+evd8ecwHwYDVR0jBBgwFoAUye8hEQprOJ3TR44ptavPsK0SFiQwDwYD\nVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAha/QcJ3m0f7ZiZEN2R0c\n4U3mhVYHqjZXXKu+ek5v/zUKG8JPWD5IOViFcoBlkXUO9KxTT3c1khpu16t6M4AV\n/45u+d5NJOJqVlezgkANe9Jc+oX0Ti1vier5oavgJV+120yDazv+K0UzJFv60Z4/\nZ6cm1edbFRVY/di5APXr+ADAAd78LurSeOOiNjhdFpmd1D2bpNX2vptIdFJi61c9\nKU2B5zyriqzzU1pQ8mvc4Ilm8PFHpSaml7Q4yoUQpv3mAyoQEqnBxx/EH26roSbz\nxk4n0599VJQ8TrRsaRlCq7o3qXsH9BIla07zWKc6wYvxvpKKvIaYT7EoeCVJCRPT\nig==\n-----END CERTIFICATE-----\n",
+            "chain_pem": "-----BEGIN CERTIFICATE-----\nMIIDhjCCAm6gAwIBAgIBATANBgkqhkiG9w0BAQsFADBcMSYwJAYDVQQDDB1GYWtl\nS2l0IFRlc3QgQ0EgKG5vdCB0cnVzdGVkKTEQMA4GA1UECgwHZmFrZWtpdDELMAkG\nA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUwHhcNMjYxMDE2MTA0OTEyWhcN\nMzYxMDEzMTA0OTEyWjBcMSYwJAYDVQQDDB1GYWtlS2l0IFRlc3QgQ0EgKG5vdCB0\ncnVzdGVkKTEQMA4GA1UECgwHZmFrZWtpdDELMAkGA1UEBhMCQVUxEzARBgNVBAgM\nClNvbWUtU3RhdGUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC58wMy\nOomPpqKmYB+QTIY6qcWSeaTI/dJtqtNer4BMdxWaEoF1h4LIP9gDh/oWMTZOP843\nhKxQAI/F6siefCDbMDmEjMSNEv0F+kxnL1Jyj9250zyPl/1E3xhewvIKu9pkXn/Z\n4Ep56NZAY/kAdHh7BSTgHi+VUKq3QHRPfblf8jp3XSF5w5xvOUkRHtoKn3kv6Dk3\nxCkkEQxJ8NhjIwHdT7Qlscb9NKysvm83mNjO138a7kvpRUoBhzhD/ibgHgaioJw1\nBUD5nfJ4zChpcndYvHm0xTaUxsSO4atbQjNBtSrOYoWpsuB1EU73ckK9yj2rfy7G\n+Lu1W87b4OGamA45AgMBAAGjUzBRMB0GA1UdDgQWBBTJ7yERCms4ndNHjim1q8+w\nrRIWJDAfBgNVHSMEGDAWgBTJ7yERCms4ndNHjim1q8+wrRIWJDAPBgNVHRMBAf8E\nBTADAQH/MA0GCSqGSIb3DQEBCwUAA4IBAQCt2ErvaVmIsH8LssLyVU094sAvSBXZ\ngI78QKmOWwCPe7nMZWIJvk0FPJOoXmOGSuEqCWcwTDdHb6qyGS4BeGKF4aS2hNQp\nqhuXyRmrJkqfoB13IBNf6XjGm0Dbx/wrt1A5DkV4r3dOEz3FmDLmYQuP1rFyszh1\nVkIOE1/7Aexzlqdwst+ea8r6/a/8Yv/xXe62KKinPaRy09BA5Pf3Md+kwWUZRaGy\nD38fJ1KbdywHOxOByHtFb7ifQdUG3SaKbrXgJ4kDCB/VBGI7DZPmB6532c4roxZ/\nGEPKAJnMu9xjZA2buPUdMienKHR8mPiOYHEHYzuknIuk1eU5q1XtcxXq\n-----END CERTIFICATE-----\n",
+            "not_before": "2026-10-16T10:49:12Z",
+            "not_after": "2027-11-17T10:49:12Z",
+            "price": {
+                "due_now": {
+                    "amount": "19.99",
+                    "currency": "GBP",
+                    "period": null
+                },
+                "recurring": null
+            },
+            "payment": {
+                "required": false,
+                "status": "paid",
+                "method": "invoice",
+                "pay_url": null,
+                "invoice_id": "MUAhDkws8c"
+            },
+            "cancellation": {
+                "self_service": false,
+                "notice_days": null,
+                "terms_url": null
+            },
+            "group": "production",
+            "tags": {},
+            "created_at": "2026-10-16T10:49:07Z"
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 4
+        }
+    }
+}

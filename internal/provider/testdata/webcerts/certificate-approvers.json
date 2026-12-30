@@ -1,0 +1,13 @@
+{
+    "data": {
+        "domain": "alice.example",
+        "approvers": [
+            "admin@alice.example",
+            "administrator@alice.example",
+            "hostmaster@alice.example",
+            "postmaster@alice.example",
+            "webmaster@alice.example"
+        ],
+        "source": "authoritative"
+    }
+}

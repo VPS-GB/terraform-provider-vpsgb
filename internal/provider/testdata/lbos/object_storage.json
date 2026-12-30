@@ -1,0 +1,45 @@
+{
+    "data": {
+        "id": "VPSGB-OBJ-RTLJMS44",
+        "name": "Alice buckets",
+        "plan": "obj-50",
+        "region": "lon1",
+        "status": "active",
+        "status_reason": null,
+        "status_message": null,
+        "required_action": null,
+        "state": "ready",
+        "storage_gb": 50,
+        "allowance_enforced": false,
+        "s3_endpoint": "http://storage.fakekit.invalid/object-storage",
+        "s3_region": "us-east-1",
+        "s3_path_style": true,
+        "price": {
+            "due_now": {
+                "amount": "1.50",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": {
+                "amount": "1.50",
+                "currency": "GBP",
+                "period": "month"
+            }
+        },
+        "payment": {
+            "required": true,
+            "status": "paid",
+            "method": "review",
+            "pay_url": null,
+            "invoice_id": null
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": 7,
+            "terms_url": null
+        },
+        "group": null,
+        "tags": {},
+        "created_at": "2026-10-16T08:33:38Z"
+    }
+}

@@ -1,0 +1,1 @@
+{"error":{"code":"wrong_state","message":"This server has no IPv6 address yet, so a hostname has nothing to point at.","details":{"reason":"no_ipv6","current_status":"active","current_state":null},"request_id":"b50e94f235387807965c486437e40995"}}

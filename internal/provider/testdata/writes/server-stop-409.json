@@ -1,0 +1,1 @@
+{"error":{"code":"wrong_state","message":"The server cannot stop in the state it is in now.","details":{"current_status":"active","current_state":"stopped"},"request_id":"5895104049dc1a982b53c6e83bf909e2"}}

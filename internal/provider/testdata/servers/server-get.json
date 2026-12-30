@@ -1,0 +1,60 @@
+{
+    "data": {
+        "id": "VPSGB-VPS-F6S62322",
+        "name": "alice-web-1",
+        "plan": "AB-1.1",
+        "image": null,
+        "region": "lon1",
+        "status": "active",
+        "status_reason": null,
+        "status_message": "Your server is ready.",
+        "required_action": null,
+        "state": "running",
+        "vcpu": 1,
+        "cpu_share": null,
+        "memory_mb": 1024,
+        "disk_gb": 10,
+        "architecture": "aarch64",
+        "addresses": [
+            {
+                "address": "10.128.1.3",
+                "ip_version": 4,
+                "scope": "private"
+            }
+        ],
+        "ipv4": "10.128.1.3",
+        "ipv6": null,
+        "hostname": null,
+        "default_user": null,
+        "ssh_key_fingerprint": null,
+        "price": {
+            "due_now": {
+                "amount": "5.00",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": {
+                "amount": "5.00",
+                "currency": "GBP",
+                "period": "month"
+            }
+        },
+        "payment": {
+            "required": false,
+            "status": "none",
+            "method": "invoice",
+            "pay_url": null,
+            "invoice_id": null
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": 7,
+            "terms_url": null
+        },
+        "group": "web",
+        "tags": {
+            "env": "prod"
+        },
+        "created_at": "2026-10-16T08:46:13Z"
+    }
+}

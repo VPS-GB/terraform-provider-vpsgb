@@ -1,0 +1,1 @@
+{"error":{"code":"conflict","message":"This account already has object storage: there is one per account. Import it rather than ordering another.","details":{"reason":"already_subscribed","resource_id":"VPSGB-OBJ-L7KF6VCH"},"request_id":"52da6fbec502627f9adbec8490685961"}}

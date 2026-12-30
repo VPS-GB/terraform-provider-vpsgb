@@ -1,0 +1,48 @@
+{
+    "data": {
+        "id": "VPSGB-LBR-AM85FYLW",
+        "name": "Alice front door",
+        "plan": "lb-standard",
+        "region": "lon1",
+        "status": "awaiting_customer",
+        "status_reason": "payment",
+        "status_message": "Payment is due before this is set up.",
+        "required_action": {
+            "type": "payment",
+            "url": "https://www.vpsgb.co.uk/pay?product=load-balancer&ref=VPSGB-LBR-AM85FYLW",
+            "instructions": "Pay the first month's invoice, at the link or from the invoice we emailed. The load balancer is built once it is paid."
+        },
+        "state": null,
+        "health": null,
+        "addresses": [],
+        "max_listeners": 2,
+        "max_targets_per_listener": 5,
+        "price": {
+            "due_now": {
+                "amount": "6.00",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": {
+                "amount": "6.00",
+                "currency": "GBP",
+                "period": "month"
+            }
+        },
+        "payment": {
+            "required": true,
+            "status": "due",
+            "method": "invoice",
+            "pay_url": "https://www.vpsgb.co.uk/pay?product=load-balancer&ref=VPSGB-LBR-AM85FYLW",
+            "invoice_id": "mJCus2VjGq"
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": 7,
+            "terms_url": null
+        },
+        "group": null,
+        "tags": {},
+        "created_at": "2026-10-16T08:33:38Z"
+    }
+}

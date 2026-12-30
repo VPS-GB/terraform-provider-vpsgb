@@ -1,0 +1,59 @@
+{
+    "data": {
+        "id": "VPSGB-SSL-TBTATTPV",
+        "name": null,
+        "product": "positivessl",
+        "common_name": "files.alice.example",
+        "additional_names": [],
+        "validation_method": "http_file",
+        "approver_email": null,
+        "server_type": "apache",
+        "organization": null,
+        "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICqDCCAZACAQAwYzEcMBoGA1UEAwwTZmlsZXMuYWxpY2UuZXhhbXBsZTELMAkG\nA1UEBhMCR0IxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoMGEludGVybmV0\nIFdpZGdpdHMgUHR5IEx0ZDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEB\nALAOwu1KoeapyhB93SXwP73q1qF+5YAQEP/1HdJ4L9htB/Csn9oqKesz7TMp1wue\nVJQjSJYN0xTiI8j8M5tFDB3CJsV4f0DNe9sE8a1SLpkfCGuWIo/GtZApY34cT1q/\n52GCDNkVbCmmPgE2f7LTWRKPKDYYiZ+m4aBcIkayAm6tq9yY2OVfdFmPazXrAbxy\nE7mTwTxYJzdPIdJJeauIyrM0AZp/l0MPiXvtxY141L6pdTmrQLg3c4riBC/5sG+V\n8wgeJc011zxRYfxQ8f5/xHv0LoYI1PNVeVvdF0M4OzSkj3MMVDD2rSkvcD/gXPM6\nj/lD7xDzWy2XrMs8+kyPGckCAwEAAaAAMA0GCSqGSIb3DQEBCwUAA4IBAQALNZBh\nOiryWkZ4qqPpUtgEJEU4GsRKOzslswmjuboQlHxEWqi8hV4DpZB0ZEtXVQEjN/qU\nnPMAt3QnU0nHBZKhHsSgs5KGb+5kfnMMKcWYKMBetGemBxWzQ+zYz48nZ1zsgZV2\nUiO5cuWmmx+wZzf5/rwVFWPunkVIMEar8JmM25r/Vso6NI5TdO+x2dYXg6mSXJP8\nEQR/vGrj368sjvJOWrC8GFumu+uXCd7OndS82zgL80xFnbBra42lDVDqrMvvSJ3z\nbNFuLERjT74uZ+F32vYEbX0RxCs16jzC76FrIv5mGPnK+83XYgQGrrq8FaxoR2R8\ncbkiwvQoS/MnHzWq\n-----END CERTIFICATE REQUEST-----\n",
+        "term_months": 12,
+        "status": "awaiting_customer",
+        "status_reason": "domain_validation",
+        "status_message": "The certificate authority needs to confirm you control this domain.",
+        "required_action": {
+            "type": "domain_validation",
+            "url": "https://www.vpsgb.co.uk/ssl-order?ref=VPSGB-SSL-TBTATTPV",
+            "instructions": "Serve the file in validation.http_file at http://files.alice.example/.well-known/pki-validation/30735C11870B9FFDEBF4FD726F108309.txt over plain HTTP, with no redirect. It is checked every few minutes."
+        },
+        "validation": {
+            "http_file": {
+                "path": "/.well-known/pki-validation/30735C11870B9FFDEBF4FD726F108309.txt",
+                "name": "30735C11870B9FFDEBF4FD726F108309.txt",
+                "content": "ade32353b20f4ea420291c47502c9b6c148d47f334b57fce15cb1a91f81c977e\ncomodoca.com\n47e4ad89ce1b608f"
+            },
+            "dns": null,
+            "email": null
+        },
+        "certificate_pem": null,
+        "chain_pem": null,
+        "not_before": null,
+        "not_after": null,
+        "price": {
+            "due_now": {
+                "amount": "19.99",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": null
+        },
+        "payment": {
+            "required": false,
+            "status": "paid",
+            "method": "invoice",
+            "pay_url": null,
+            "invoice_id": "7eesKnTm0s"
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": null,
+            "terms_url": null
+        },
+        "group": null,
+        "tags": {},
+        "created_at": "2026-10-16T10:49:07Z"
+    }
+}

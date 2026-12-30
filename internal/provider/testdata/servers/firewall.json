@@ -1,0 +1,164 @@
+{
+    "data": {
+        "id": "account",
+        "default_rules": true,
+        "rules": [
+            {
+                "protocol": "icmp",
+                "port": null,
+                "sources": [
+                    "203.0.113.0/24"
+                ],
+                "description": null
+            },
+            {
+                "protocol": "tcp",
+                "port": "80",
+                "sources": [
+                    "198.51.100.7/32",
+                    "203.0.113.0/24"
+                ],
+                "description": null
+            },
+            {
+                "protocol": "tcp",
+                "port": "8000-8100",
+                "sources": [
+                    "192.0.2.0/24"
+                ],
+                "description": null
+            },
+            {
+                "protocol": "udp",
+                "port": "53",
+                "sources": [
+                    "10.128.1.0/24"
+                ],
+                "description": null
+            }
+        ],
+        "effective_rules": [
+            {
+                "id": "15bd39f2-7ac7-4e91-a81c-5e8da5ce6838",
+                "firewall": "account",
+                "protocol": "icmp",
+                "port": null,
+                "ip_version": 4,
+                "source": null,
+                "source_kind": "management",
+                "default": true,
+                "description": null
+            },
+            {
+                "id": "3a2fa884-6db6-4b4a-8ddf-866fcc65beae",
+                "firewall": "account",
+                "protocol": "icmp",
+                "port": null,
+                "ip_version": 4,
+                "source": null,
+                "source_kind": "management",
+                "default": true,
+                "description": null
+            },
+            {
+                "id": "53416a1d-1f7b-4c1f-90ac-eb3e294e8445",
+                "firewall": "account",
+                "protocol": "icmp",
+                "port": null,
+                "ip_version": 4,
+                "source": "10.128.1.0/24",
+                "source_kind": "cidr",
+                "default": true,
+                "description": null
+            },
+            {
+                "id": "a7b209df-a398-4f21-ab3d-044d0437e3c4",
+                "firewall": "account",
+                "protocol": "icmp",
+                "port": null,
+                "ip_version": 4,
+                "source": "203.0.113.0/24",
+                "source_kind": "cidr",
+                "default": false,
+                "description": null
+            },
+            {
+                "id": "9b6585b2-b746-4414-87d6-cdd5d7ab60c4",
+                "firewall": "account",
+                "protocol": "tcp",
+                "port": "22",
+                "ip_version": 4,
+                "source": null,
+                "source_kind": "management",
+                "default": true,
+                "description": null
+            },
+            {
+                "id": "acad07c7-edf7-4461-9373-3b9ed1542d37",
+                "firewall": "account",
+                "protocol": "tcp",
+                "port": "22",
+                "ip_version": 4,
+                "source": null,
+                "source_kind": "management",
+                "default": true,
+                "description": null
+            },
+            {
+                "id": "5239e7d5-719d-456d-96a6-8e9c30d83677",
+                "firewall": "account",
+                "protocol": "tcp",
+                "port": "22",
+                "ip_version": 4,
+                "source": "10.128.1.0/24",
+                "source_kind": "cidr",
+                "default": true,
+                "description": null
+            },
+            {
+                "id": "b38a64da-715b-46d7-a57e-d36b9ecf3a7d",
+                "firewall": "account",
+                "protocol": "tcp",
+                "port": "80",
+                "ip_version": 4,
+                "source": "198.51.100.7/32",
+                "source_kind": "cidr",
+                "default": false,
+                "description": null
+            },
+            {
+                "id": "fde4535a-64c3-4bc6-af96-e50e9899d856",
+                "firewall": "account",
+                "protocol": "tcp",
+                "port": "80",
+                "ip_version": 4,
+                "source": "203.0.113.0/24",
+                "source_kind": "cidr",
+                "default": false,
+                "description": null
+            },
+            {
+                "id": "945ee263-a449-4456-80e5-b7aa5da54a3a",
+                "firewall": "account",
+                "protocol": "tcp",
+                "port": "8000-8100",
+                "ip_version": 4,
+                "source": "192.0.2.0/24",
+                "source_kind": "cidr",
+                "default": false,
+                "description": null
+            },
+            {
+                "id": "2a0715e5-b1f5-41c5-95a1-e0ae61f0a5e9",
+                "firewall": "account",
+                "protocol": "udp",
+                "port": "53",
+                "ip_version": 4,
+                "source": "10.128.1.0/24",
+                "source_kind": "cidr",
+                "default": false,
+                "description": null
+            }
+        ]
+    }
+}

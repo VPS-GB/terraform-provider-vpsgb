@@ -1,0 +1,14 @@
+{
+    "data": {
+        "web_site_id": "VPSGB-WEB-GE9QT2TF",
+        "repository_url": "https://github.com/alice-fakekit/site",
+        "branch": "main",
+        "deploy_status": "ok",
+        "live_commit": "0af09212a62eb9de6a73e2c2d77dd0ca36657ef3",
+        "deployed_at": "2026-10-16T10:44:14Z",
+        "checked_at": "2026-10-16T10:48:14Z",
+        "connected_at": "2026-10-16T10:39:14Z",
+        "last_error": null,
+        "consecutive_failures": 0
+    }
+}

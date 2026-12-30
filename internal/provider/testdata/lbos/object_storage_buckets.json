@@ -1,0 +1,26 @@
+{
+    "data": [
+        {
+            "name": "it-backups",
+            "object_storage_id": "VPSGB-OBJ-RTLJMS44",
+            "public": null,
+            "public_url": null,
+            "object_count": 0,
+            "bytes": 0
+        },
+        {
+            "name": "it-photos",
+            "object_storage_id": "VPSGB-OBJ-RTLJMS44",
+            "public": null,
+            "public_url": null,
+            "object_count": 1,
+            "bytes": 19
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 2
+        }
+    }
+}

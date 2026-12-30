@@ -1,0 +1,10 @@
+bin/
+dev.tfrc
+dist/
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+*.tfvars
+examples/**/.terraform*

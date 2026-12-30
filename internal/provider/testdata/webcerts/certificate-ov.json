@@ -1,0 +1,60 @@
+{
+    "data": {
+        "id": "VPSGB-SSL-BDA6QZ33",
+        "name": null,
+        "product": "instantssl-pro-ov",
+        "common_name": "ov.alice.example",
+        "additional_names": [],
+        "validation_method": "email",
+        "approver_email": "admin@alice.example",
+        "server_type": "apache",
+        "organization": {
+            "name": "Alice Fakekit Ltd",
+            "registration_number": "01234567",
+            "address": "1 Test Street",
+            "city": "London",
+            "region": "Greater London",
+            "postal_code": "SW1A 1AA",
+            "country": "GB",
+            "phone": "+44 20 7946 0000"
+        },
+        "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICpTCCAY0CAQAwYDEZMBcGA1UEAwwQb3YuYWxpY2UuZXhhbXBsZTELMAkGA1UE\nBhMCR0IxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoMGEludGVybmV0IFdp\nZGdpdHMgUHR5IEx0ZDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALFw\ns3aZ7U3s5kQF3Mzca7XiergbTyOEV/307HsRN0mz1q9IC/VxsgoG6lq89y4lDqqR\ncKx/EDnQRw4tmce8oUcOo2xsA8X6RTFOpd79DpUZxzA1mySkZuV55aCi984O9jtZ\nunycgyUzKuyXWhf0lKxlMYMONEgNoKR2B7Q4MG55dDUvtrqmIXt7RPilm4Uorxar\n/4y09z/Ep3m+Mjnpz65kzO630vPl5iRWbwTnkXK+w+l2VA/7pVfC2yTcr3s+HSsF\niRBaepfGJhEiExZgfz1TBz0mfYMqr1d/d9PNb3FjzoLXz9jtAI+UL7eC+bU/hFBD\nQW5l4yFUK19cuVYRgnkCAwEAAaAAMA0GCSqGSIb3DQEBCwUAA4IBAQCDNM2xFz3s\nuypYtN+GRjQmTCqQ6fckYdxAylDqx/zjThNdDRkyQmCvfcr5t3Rcj/hStCGef9u7\n4CnI6AIPcoeIvBFmu0iN3fdpYP9ToST9XA69m6kjtKwEpj/KXG+83eJLF0dso6d3\nvXRwRxkISOPyx9R4qpmkCc29z4UAZxHDQifqAgbd2H77ghxK9ixi3g/BqZPflIHm\nzyy2+nIbdGXzR4QRI/jauik3uT+OhVvkZMw8rsxWZ+C3pSjgFlGLF8gqkx5Tl1d/\n5OczVtvrkKBuNGdLBpVKnBd99uJfh/7AQf0dfuAiy7htUafxOUZ0t5j3dbL3nH0X\nve3ZutmWVlkk\n-----END CERTIFICATE REQUEST-----\n",
+        "term_months": 12,
+        "status": "awaiting_customer",
+        "status_reason": "payment",
+        "status_message": "Your invoice has been emailed. The certificate is ordered as soon as it is paid.",
+        "required_action": {
+            "type": "payment",
+            "url": "https://www.vpsgb.co.uk/pay?product=ssl&ref=VPSGB-SSL-BDA6QZ33",
+            "instructions": "Pay the invoice. The certificate is ordered from the certificate authority automatically once it is paid."
+        },
+        "validation": null,
+        "certificate_pem": null,
+        "chain_pem": null,
+        "not_before": null,
+        "not_after": null,
+        "price": {
+            "due_now": {
+                "amount": "38.38",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": null
+        },
+        "payment": {
+            "required": true,
+            "status": "due",
+            "method": "invoice",
+            "pay_url": "https://www.vpsgb.co.uk/pay?product=ssl&ref=VPSGB-SSL-BDA6QZ33",
+            "invoice_id": "s8PwEzPjVR"
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": null,
+            "terms_url": null
+        },
+        "group": null,
+        "tags": {},
+        "created_at": "2026-10-16T10:49:07Z"
+    }
+}

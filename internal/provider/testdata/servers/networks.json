@@ -1,0 +1,20 @@
+{
+    "data": [
+        {
+            "id": "cbe4bfb3-c2fd-4631-8337-15b068631012",
+            "cidr": "10.128.1.0/24",
+            "gateway_ip": "10.128.1.1",
+            "dhcp": true,
+            "routes_to_internet": false,
+            "server_ids": [
+                "VPSGB-VPS-F6S62322"
+            ]
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 1
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "data": [
+        {
+            "type": "created",
+            "message": "Created",
+            "started_at": "2026-10-16T08:46:10Z"
+        },
+        {
+            "type": "snapshot_taken",
+            "message": "Snapshot taken",
+            "started_at": "2026-10-16T08:46:17Z"
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 2
+        }
+    }
+}

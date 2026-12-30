@@ -1,0 +1,55 @@
+{
+    "data": {
+        "id": "VPSGB-SSL-YGVCDMBG",
+        "name": null,
+        "product": "positivessl",
+        "common_name": "dns.alice.example",
+        "additional_names": [],
+        "validation_method": "dns_cname",
+        "approver_email": null,
+        "server_type": "apache",
+        "organization": null,
+        "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIICpjCCAY4CAQAwYTEaMBgGA1UEAwwRZG5zLmFsaWNlLmV4YW1wbGUxCzAJBgNV\nBAYTAkdCMRMwEQYDVQQIDApTb21lLVN0YXRlMSEwHwYDVQQKDBhJbnRlcm5ldCBX\naWRnaXRzIFB0eSBMdGQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCH\nb0qoStq7gx/taxaA1LNT3F1EBNSCd7M0DnNaFc2CDjJHcDMn73PLavrRKZp320aJ\ngZXld20ERdseegwxPMcHNu7R4UYIB5qSnQNlVzVdAN8eHgGGA7WN9QRz/YHsev53\nNa0a0WhjhImvv0nLfYYMKqlyaFNaqfOZE8eCtKnQrDljsEz1DYTBPwYbLSjmt/9Q\nWsdJ9Zii1FL3tQzl11gorjXgYjGSOHzhWkg7rAu3693i001Cjz7QkmHoxxejeIyT\nA99saImNvaclFvT7TWJnf3ISr/u9AzfWZCCLM4b/nDtPRe49HALS71PF2knkm8wY\nukxrQ962fyqZ0O5bEUo9AgMBAAGgADANBgkqhkiG9w0BAQsFAAOCAQEAUKx627V1\nGl0UfQa3IzlRu1suOlkyEKHyJBcKzjrybhmke7mF+o/uDhJSclrbdEaKgZ19GoJu\nWnpBwxD8J+cemDyEt6qC7rf69cpdY7HUXQruAHTRgo4IgpbM1/pBRi23sLxbzxP/\nC5mvXBUH6pDZ6PjG5B4vLP4zGePF4LLVtX39XusRnJtgdQ1qCFLhPQC03SNr3qgf\nTnYJBS2KiBbhljrqeDHpjSFaudTwmFDZVkgTchIHjsZNNKx8NuGOsQ7O7sxai0+R\nqOksynSkWhmhKsVR/qEo0zST1yePTXiWty3vmTMPbmHPHrWHubnEItXxRAh70Wst\n6yHBNHALIPj83A==\n-----END CERTIFICATE REQUEST-----\n",
+        "term_months": 12,
+        "status": "active",
+        "status_reason": null,
+        "status_message": "Your certificate has been issued.",
+        "required_action": null,
+        "validation": {
+            "http_file": null,
+            "dns": {
+                "name": "_f4180d8d5a49511f6e2561ae45e88de8.dns.alice.example",
+                "type": "CNAME",
+                "value": "0666bf406ba237d6a3bf4a29726374a5.2ffce8e5c06d765843681ba904fef08a.sectigo.com"
+            },
+            "email": null
+        },
+        "certificate_pem": "-----BEGIN CERTIFICATE-----\nMIIDjTCCAnWgAwIBAgIDRKojMA0GCSqGSIb3DQEBCwUAMFwxJjAkBgNVBAMMHUZh\na2VLaXQgVGVzdCBDQSAobm90IHRydXN0ZWQpMRAwDgYDVQQKDAdmYWtla2l0MQsw\nCQYDVQQGEwJBVTETMBEGA1UECAwKU29tZS1TdGF0ZTAeFw0yNjEwMTYxMDQ5MTJa\nFw0yNzExMTcxMDQ5MTJaMGExGjAYBgNVBAMMEWRucy5hbGljZS5leGFtcGxlMQsw\nCQYDVQQGEwJHQjETMBEGA1UECAwKU29tZS1TdGF0ZTEhMB8GA1UECgwYSW50ZXJu\nZXQgV2lkZ2l0cyBQdHkgTHRkMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC\nAQEAh29KqErau4Mf7WsWgNSzU9xdRATUgnezNA5zWhXNgg4yR3AzJ+9zy2r60Sma\nd9tGiYGV5XdtBEXbHnoMMTzHBzbu0eFGCAeakp0DZVc1XQDfHh4BhgO1jfUEc/2B\n7Hr+dzWtGtFoY4SJr79Jy32GDCqpcmhTWqnzmRPHgrSp0Kw5Y7BM9Q2EwT8GGy0o\n5rf/UFrHSfWYotRS97UM5ddYKK414GIxkjh84VpIO6wLt+vd4tNNQo8+0JJh6McX\no3iMkwPfbGiJjb2nJRb0+01iZ39yEq/7vQM31mQgizOG/5w7T0XuPRwC0u9TxdpJ\n5JvMGLpMa0Petn8qmdDuWxFKPQIDAQABo1MwUTAdBgNVHQ4EFgQUhHIYvSi74wHc\nFi/vyfoE+evd8ecwHwYDVR0jBBgwFoAUye8hEQprOJ3TR44ptavPsK0SFiQwDwYD\nVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAha/QcJ3m0f7ZiZEN2R0c\n4U3mhVYHqjZXXKu+ek5v/zUKG8JPWD5IOViFcoBlkXUO9KxTT3c1khpu16t6M4AV\n/45u+d5NJOJqVlezgkANe9Jc+oX0Ti1vier5oavgJV+120yDazv+K0UzJFv60Z4/\nZ6cm1edbFRVY/di5APXr+ADAAd78LurSeOOiNjhdFpmd1D2bpNX2vptIdFJi61c9\nKU2B5zyriqzzU1pQ8mvc4Ilm8PFHpSaml7Q4yoUQpv3mAyoQEqnBxx/EH26roSbz\nxk4n0599VJQ8TrRsaRlCq7o3qXsH9BIla07zWKc6wYvxvpKKvIaYT7EoeCVJCRPT\nig==\n-----END CERTIFICATE-----\n",
+        "chain_pem": "-----BEGIN CERTIFICATE-----\nMIIDhjCCAm6gAwIBAgIBATANBgkqhkiG9w0BAQsFADBcMSYwJAYDVQQDDB1GYWtl\nS2l0IFRlc3QgQ0EgKG5vdCB0cnVzdGVkKTEQMA4GA1UECgwHZmFrZWtpdDELMAkG\nA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUwHhcNMjYxMDE2MTA0OTEyWhcN\nMzYxMDEzMTA0OTEyWjBcMSYwJAYDVQQDDB1GYWtlS2l0IFRlc3QgQ0EgKG5vdCB0\ncnVzdGVkKTEQMA4GA1UECgwHZmFrZWtpdDELMAkGA1UEBhMCQVUxEzARBgNVBAgM\nClNvbWUtU3RhdGUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC58wMy\nOomPpqKmYB+QTIY6qcWSeaTI/dJtqtNer4BMdxWaEoF1h4LIP9gDh/oWMTZOP843\nhKxQAI/F6siefCDbMDmEjMSNEv0F+kxnL1Jyj9250zyPl/1E3xhewvIKu9pkXn/Z\n4Ep56NZAY/kAdHh7BSTgHi+VUKq3QHRPfblf8jp3XSF5w5xvOUkRHtoKn3kv6Dk3\nxCkkEQxJ8NhjIwHdT7Qlscb9NKysvm83mNjO138a7kvpRUoBhzhD/ibgHgaioJw1\nBUD5nfJ4zChpcndYvHm0xTaUxsSO4atbQjNBtSrOYoWpsuB1EU73ckK9yj2rfy7G\n+Lu1W87b4OGamA45AgMBAAGjUzBRMB0GA1UdDgQWBBTJ7yERCms4ndNHjim1q8+w\nrRIWJDAfBgNVHSMEGDAWgBTJ7yERCms4ndNHjim1q8+wrRIWJDAPBgNVHRMBAf8E\nBTADAQH/MA0GCSqGSIb3DQEBCwUAA4IBAQCt2ErvaVmIsH8LssLyVU094sAvSBXZ\ngI78QKmOWwCPe7nMZWIJvk0FPJOoXmOGSuEqCWcwTDdHb6qyGS4BeGKF4aS2hNQp\nqhuXyRmrJkqfoB13IBNf6XjGm0Dbx/wrt1A5DkV4r3dOEz3FmDLmYQuP1rFyszh1\nVkIOE1/7Aexzlqdwst+ea8r6/a/8Yv/xXe62KKinPaRy09BA5Pf3Md+kwWUZRaGy\nD38fJ1KbdywHOxOByHtFb7ifQdUG3SaKbrXgJ4kDCB/VBGI7DZPmB6532c4roxZ/\nGEPKAJnMu9xjZA2buPUdMienKHR8mPiOYHEHYzuknIuk1eU5q1XtcxXq\n-----END CERTIFICATE-----\n",
+        "not_before": "2026-10-16T10:49:12Z",
+        "not_after": "2027-11-17T10:49:12Z",
+        "price": {
+            "due_now": {
+                "amount": "19.99",
+                "currency": "GBP",
+                "period": null
+            },
+            "recurring": null
+        },
+        "payment": {
+            "required": false,
+            "status": "paid",
+            "method": "invoice",
+            "pay_url": null,
+            "invoice_id": "MUAhDkws8c"
+        },
+        "cancellation": {
+            "self_service": false,
+            "notice_days": null,
+            "terms_url": null
+        },
+        "group": "production",
+        "tags": {},
+        "created_at": "2026-10-16T10:49:07Z"
+    }
+}

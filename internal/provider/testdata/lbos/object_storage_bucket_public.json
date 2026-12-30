@@ -1,0 +1,10 @@
+{
+    "data": {
+        "name": "it-photos",
+        "object_storage_id": "VPSGB-OBJ-RTLJMS44",
+        "public": true,
+        "public_url": "http://storage.fakekit.invalid/object-storage/it-photos",
+        "object_count": 1,
+        "bytes": 19
+    }
+}

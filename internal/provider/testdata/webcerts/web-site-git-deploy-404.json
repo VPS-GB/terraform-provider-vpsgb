@@ -1,0 +1,10 @@
+{
+    "error": {
+        "code": "not_found",
+        "message": "No Git repository is connected to this website.",
+        "details": {
+            "reason": "not_connected"
+        },
+        "request_id": "cf463455569353ac8fd131284a900653"
+    }
+}

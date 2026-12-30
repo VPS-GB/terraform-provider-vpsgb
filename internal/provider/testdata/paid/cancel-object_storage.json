@@ -1,0 +1,1 @@
+{"error":{"code":"cancellation_required","message":"this cannot be cancelled through the API yet: cancel it with support, with 7 days' notice. To stop managing it in Terraform without cancelling, use a removed {} block.","details":{"reason":"support_only","cancellation":{"self_service":false,"notice_days":7,"terms_url":null}},"request_id":"568ccb4416b3c11f9cf80d3bf0788361"}}

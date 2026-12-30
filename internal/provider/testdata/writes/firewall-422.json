@@ -1,0 +1,1 @@
+{"error":{"code":"validation_failed","message":"Some fields are not valid.","details":{"fields":[{"location":"body","pointer":"/rules/0/sources/0","code":"not_canonical","message":"send 192.0.2.0/24"}]},"request_id":"b4af4229a26d5e65e5b1d7f89d6a8319"}}

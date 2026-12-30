@@ -1,0 +1,26 @@
+{
+    "data": [
+        {
+            "id": "laptop",
+            "name": "laptop",
+            "type": "ssh-ed25519",
+            "fingerprint": "SHA256:GF0r7lhK+uECzhWmvBxQ8+r+Qt3Qtt1qfZjOR/18+aQ",
+            "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC4VtAUlxGDigs0H8xg3otv5APxT3dQ6j06EwNS7bFDC sam@laptop",
+            "created_at": null
+        },
+        {
+            "id": "work key",
+            "name": "work key",
+            "type": "ssh-ed25519",
+            "fingerprint": "SHA256:Cn/wiyeKTMDtBrm0IEPpAqQ/cJIrw6Dalwu9npCtQko",
+            "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEwv84GQRch+17rwikCLgnRUDOQWesiN7mOE/mGaU5wC work key",
+            "created_at": null
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 2
+        }
+    }
+}

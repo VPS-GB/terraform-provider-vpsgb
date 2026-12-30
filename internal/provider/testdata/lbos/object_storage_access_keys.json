@@ -1,0 +1,16 @@
+{
+    "data": [
+        {
+            "access_key_id": "aab3a520219a3f018f5f30cc43f24f2a",
+            "object_storage_id": "VPSGB-OBJ-RTLJMS44",
+            "created_at": null,
+            "description": null
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 1
+        }
+    }
+}

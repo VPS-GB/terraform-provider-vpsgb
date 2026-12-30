@@ -1,0 +1,104 @@
+{
+    "data": [
+        {
+            "id": "VPSGB-LBR-AM85FYLW",
+            "name": "Alice front door",
+            "plan": "lb-standard",
+            "region": "lon1",
+            "status": "awaiting_customer",
+            "status_reason": "payment",
+            "status_message": "Payment is due before this is set up.",
+            "required_action": {
+                "type": "payment",
+                "url": "https://www.vpsgb.co.uk/pay?product=load-balancer&ref=VPSGB-LBR-AM85FYLW",
+                "instructions": "Pay the first month's invoice, at the link or from the invoice we emailed. The load balancer is built once it is paid."
+            },
+            "state": null,
+            "health": null,
+            "addresses": [],
+            "max_listeners": 2,
+            "max_targets_per_listener": 5,
+            "price": {
+                "due_now": {
+                    "amount": "6.00",
+                    "currency": "GBP",
+                    "period": null
+                },
+                "recurring": {
+                    "amount": "6.00",
+                    "currency": "GBP",
+                    "period": "month"
+                }
+            },
+            "payment": {
+                "required": true,
+                "status": "due",
+                "method": "invoice",
+                "pay_url": "https://www.vpsgb.co.uk/pay?product=load-balancer&ref=VPSGB-LBR-AM85FYLW",
+                "invoice_id": "mJCus2VjGq"
+            },
+            "cancellation": {
+                "self_service": false,
+                "notice_days": 7,
+                "terms_url": null
+            },
+            "group": null,
+            "tags": {},
+            "created_at": "2026-10-16T08:33:38Z"
+        },
+        {
+            "id": "VPSGB-LBR-Y2QPCMHC",
+            "name": "IT front door",
+            "plan": "lb-standard",
+            "region": "lon1",
+            "status": "active",
+            "status_reason": null,
+            "status_message": null,
+            "required_action": null,
+            "state": null,
+            "health": null,
+            "addresses": [
+                {
+                    "address": "10.128.1.4",
+                    "ip_version": 4,
+                    "scope": "private"
+                }
+            ],
+            "max_listeners": 2,
+            "max_targets_per_listener": 5,
+            "price": {
+                "due_now": {
+                    "amount": "6.00",
+                    "currency": "GBP",
+                    "period": null
+                },
+                "recurring": {
+                    "amount": "6.00",
+                    "currency": "GBP",
+                    "period": "month"
+                }
+            },
+            "payment": {
+                "required": true,
+                "status": "paid",
+                "method": "invoice",
+                "pay_url": null,
+                "invoice_id": "PKk82YREZF"
+            },
+            "cancellation": {
+                "self_service": false,
+                "notice_days": 7,
+                "terms_url": null
+            },
+            "group": null,
+            "tags": {},
+            "created_at": "2026-10-16T08:35:24Z"
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "next_cursor": null,
+            "total": 2
+        }
+    }
+}
