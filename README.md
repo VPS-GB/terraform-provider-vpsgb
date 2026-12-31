@@ -205,3 +205,7 @@ make generate   # terraform fmt the examples, regenerate docs/
 Run the acceptance tests against a test instance of the API, never against
 production. The tests
 refuse an endpoint on vpsgb.co.uk unless `VPSGB_ACC_ALLOW_PRODUCTION=1` is set.
+
+## Licence
+
+[Mozilla Public License 2.0](LICENSE).
